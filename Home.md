@@ -13,3 +13,10 @@ They are not the best talks in 20xx (or ever), nor will they supercharge your ca
 [Super considered super!](https://www.youtube.com/watch?v=EiOglTERPEo) by Raymond Hettinger. Goes deeper into Python inheritance; great, but leave it for later.
 
 [API design: Lessons Learned](https://www.youtube.com/watch?v=heJuQWNdwJI) by Raymond Hettinger.
+
+[The Clean Architecture in Python](https://youtu.be/DJtef410XaM) by Brandon Rhodes.
+
+[You look at it till a solution occurs](https://youtu.be/S0CU0VqcYhI) by Brandon Rhodes.
+
+[Programming is terrible: Lessons learned from a life wasted](https://youtu.be/_eVcYAIzJfA) by Thomas Edward Figg.
+
