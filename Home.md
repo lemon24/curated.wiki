@@ -10,6 +10,6 @@ They are not the best talks in 20xx (or ever), nor will they supercharge your ca
 
 [Python's Class Development Toolkit](https://www.youtube.com/watch?v=HTLu2DFOdTg) by Raymond Hettinger. Python OOP done right.
 
-[Super considered super! by Raymond Hettinger](https://www.youtube.com/watch?v=EiOglTERPEo). Goes deeper into Python inheritance; great, but leave it for later.
+[Super considered super!](https://www.youtube.com/watch?v=EiOglTERPEo) by Raymond Hettinger. Goes deeper into Python inheritance; great, but leave it for later.
 
 [API design: Lessons Learned](https://www.youtube.com/watch?v=heJuQWNdwJI) by Raymond Hettinger.
