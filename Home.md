@@ -20,3 +20,4 @@ They are not the best talks in 20xx (or ever), nor will they supercharge your ca
 
 [Programming is terrible: Lessons learned from a life wasted](https://youtu.be/_eVcYAIzJfA) by Thomas Edward Figg.
 
+[Boundaries](https://www.youtube.com/watch?v=eOYal8elnZk) by Gary Bernhardt.
