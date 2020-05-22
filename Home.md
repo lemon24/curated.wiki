@@ -29,3 +29,11 @@ TODO: [Units Need Testing Too](https://pyvideo.org/pycon-us-2011/pycon-2011--uni
 [What Does It Take To Be An Expert At Python?](https://www.youtube.com/watch?v=7lmCu8wz8ro) by James Powell.
 
 TODO: David Beazley stuff.
+
+---
+
+[Writing Software](https://www.youtube.com/watch?v=9LfmrkyP81M) by David Heinemeier Hansson.
+
+* TDD/patterns/etc. have become a diet; people are defensive because they're invested in it. They are treated the first priority when working code and clarity should be; often, using them as the first thing to inform design makes the design worse, not better.
+* Programming is most of the time less like engineering / science and more like writing/art. You have to develop an eye by reading and writing a lot; it can't really be helped by just dropping in practices and patterns.
+* Code is just a draft, rewriting encouraged.
