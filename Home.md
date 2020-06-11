@@ -30,6 +30,8 @@ TODO: [Units Need Testing Too](https://pyvideo.org/pycon-us-2011/pycon-2011--uni
 
 TODO: David Beazley stuff.
 
+* http://www.dabeaz.com/generators/
+
 ---
 
 [Writing Software](https://www.youtube.com/watch?v=9LfmrkyP81M) by David Heinemeier Hansson.
