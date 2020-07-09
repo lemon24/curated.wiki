@@ -39,3 +39,8 @@ TODO: David Beazley stuff.
 * TDD/patterns/etc. have become a diet; people are defensive because they're invested in it. They are treated the first priority when working code and clarity should be; often, using them as the first thing to inform design makes the design worse, not better.
 * Programming is most of the time less like engineering / science and more like writing/art. You have to develop an eye by reading and writing a lot; it can't really be helped by just dropping in practices and patterns.
 * Code is just a draft, rewriting encouraged.
+
+---
+
+[Engineering for the Long Game](https://www.youtube.com/watch?v=p0jGmgIrf_M) by Astrid Atkinson.
+
