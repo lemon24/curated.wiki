@@ -53,3 +53,8 @@ TODO: David Beazley stuff.
 ---
 
 [What We Can Learn From Software History](https://www.hillelwayne.com/talks/software-history/) by Hillel Wayne.
+
+* People like narratives, even if they're not true.
+* He uses reversing a linked list interview question as an example, and finds (on Usenet archives, mostly) it was actually related to people knowing C in the 1980s, not "knowing CS", and "not thinking fast"; the change to the latter happened gradually as people moved to different contexts, forgot about the original reason, and created various post-hoc rationalizations; the most popular were cemented by various influential articles/books in the 2000s (Joel Spolsky, Cracking the Coding Interview).
+* SOLID is given as as similar example in the beginning of the talk.
+* The conclusion is that you too can research and answer your own questions about stuff, and that you should.
