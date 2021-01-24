@@ -49,3 +49,7 @@ TODO: David Beazley stuff.
 [Preventing the Collapse of Civilization](https://www.youtube.com/watch?v=pW-SOdj4Kkk) by Jonathan Blow.
 
 * [1177 BC: The Year Civilization Collapsed](https://www.youtube.com/watch?v=bRcu-ysocX4) by Eric Cline.
+
+---
+
+[What We Can Learn From Software History](https://www.hillelwayne.com/talks/software-history/) by Hillel Wayne.
