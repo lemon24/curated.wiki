@@ -74,7 +74,9 @@ TODO: David Beazley stuff.
     * It may still matter, but we don't know.
 * Software engineering is complicated, and a young field. We don't know the answers.
   * But nobody else does either. There are people saying *you must do X*, but they don't know, they're just saying that, they just believe it.
+  * We as an industry are affected by "**charisma-driven-development**".
   * "We don't actually know anything, nobody does. And that means **anybody who is certain about what is or isn't true about software is probably wrong**, and probably trying to sell you something." [emphasis mine]
+  
 * Some things that **do work**:
   * For finding defects:
     * **Lines of code**: more LOC, more bugs.
