@@ -58,3 +58,39 @@ TODO: David Beazley stuff.
 * He uses reversing a linked list interview question as an example, and finds (on Usenet archives, mostly) it was actually related to people knowing C in the 1980s, not "knowing CS", and "not thinking fast"; the change to the latter happened gradually as people moved to different contexts, forgot about the original reason, and created various post-hoc rationalizations; the most popular were cemented by various influential articles/books in the 2000s (Joel Spolsky, Cracking the Coding Interview).
 * SOLID is given as as similar example in the beginning of the talk.
 * The conclusion is that you too can research and answer your own questions about stuff, and that you should.
+
+[Intro to Empirical Software Engineering: What We Know We Don't Know](https://www.hillelwayne.com/talks/what-we-know-we-dont-know/) by Hillel Wayne.
+
+* Most everything in software is a belief. Logic is often flawed. In most cases, we don' know.
+* Empirical engineering can help.
+* There are some studies/papers, but not enough (for now).
+  * It's a young field.
+  * There are lots of inter-related factors, and it's hard to distinguish correlation from causation.
+  * One paper is not trustworthy. We need results to be replicated.
+* Some things that *don't work*:
+  * Long variable names vs. abbreviated ones: Time for debugging remains the same; long names made it easier to anchor and navigate code, short ones made people read more carefully.
+  * Code smells: Code smells are associated with bugs, but fixing the smells did not fix the bugs; parts of the code that are difficult create both smells and bugs.
+  * Programming language: Famous code mining study about how many bugs by language overturned by mistake on how commits were classified; after factoring that in, all the differences in language went away.
+    * It may still matter, but we don't know.
+* Software engineering is complicated, and a young field. We don't know the answers.
+  * But nobody else does either. There are people saying *you must do X*, but they don't know, they're just saying that, they just believe it.
+  * "We don't actually know anything, nobody does. And that means **anybody who is certain about what is or isn't true about software is probably wrong**, and probably trying to sell you something." [emphasis mine]
+* Some things that **do work**:
+  * For finding defects:
+    * **Lines of code**: more LOC, more bugs.
+    * **Organizational structure**: more cross-cutting (business) concerns, more bugs; more people touching the code, more bugs; more groups touching the code, more bugs.
+    * **Simple testing**, e.g. in distributed systems, 9/10 of crashes are caused by unhandled exceptions or config errors.
+    * **More/better requirements/design**: half of the worst bugs that are the hardest to fix are requirement or design issues.
+  * For preventing defects:
+    * This is harder; lots of things we think help, but don't, not measurably; e.g. TDD does not work measurably better than non-TDD testing.
+    * **Code review** *works*
+      * (provided they're small enough and done for shorter amounts of time)
+      * finds 60-80% of all the bugs
+      * about only 1/4 of the comment that block are about functionality, the rest are code quality
+    * Stuff that is general to knowledge workers (way more studies available)
+      * **Sleep deprivation** (lower is better)
+      * **Stress levels** (lower is better)
+      * **Hours worked** (lower is better)
+* Some books:
+  * [Making Software](https://www.goodreads.com/book/show/8553359-making-software)
+  * [The Leprechauns of Software Engineering](https://www.goodreads.com/book/show/15874425-the-leprechauns-of-software-engineering); while skeptical of the idea of empirical engineering, good for learning the methodology of evaluating research
