@@ -96,3 +96,57 @@ TODO: David Beazley stuff.
 * Some books:
   * [Making Software](https://www.goodreads.com/book/show/8553359-making-software)
   * [The Leprechauns of Software Engineering](https://www.goodreads.com/book/show/15874425-the-leprechauns-of-software-engineering); while skeptical of the idea of empirical engineering, good for learning the methodology of evaluating research
+
+---
+
+[The Mental Game of Python](https://www.youtube.com/watch?v=UANN2Eu6ZnM) by Raymond Hettinger
+
+* not about programming, about problem solving strategies
+
+chunking and aliasing
+
+* (psych concepts)
+* example: the random module
+  * instead of repeating code to get a random int in a range, write a function: transform a thing that takes n pieces of your mind to one that takes 1 (chunking)
+  * it works in the same way as range, so call it randrange: transform a thing you don't know into one you already do (aliasing)
+    * my note: that's why APIs should be symmetrical when possible
+* chunking: "it is the core of our craft; it's what we're here to do"
+* programming explained to children: "the computer gives us words that do things; what daddy does is make computers easier to use [by making new words]"
+
+solve a related but simpler problem + incremental development
+
+* the feynman method of solving probems: write down a clear problem spec; think very very hard; write down a solution
+* problem: find the path to target in json
+  * simpler problem: count occurences of target in node (list)
+    * simpler problem: check if the target *is* the node
+    * another simpler problem: check if the target is in a list node (via recursion)
+      * nested lists still work! (because recursion)
+    * another simpler problem: check if the target is a value in a dict node
+  * back to the main problem: the same flow as before, just return paths instead of counts
+* methodology that scales really well to large problems
+
+build classed independently and let inheritance discover itself
+
+* a lot of real life problems aren't tic tac toe problems, whre you can see to the end; they are chess problems, where you can't
+* problem: build a collections of data validation utilities using descriptors
+* shows how to move stuff into base classes, both for sharing a common method (behavior), and for extending a common method (behavior)
+
+* repeat 2x before refactoring for reuse; teaches you what the commonalities are
+  * my note: ties in to the Tef article
+
+repeat tasks manually until patterns emegre, then move to a function. continue to generalize as needed.
+
+* problem: convert csv to xml 
+* repeat (copy-paste) enough to let the pattern establish itself
+* small changes when refactoring (moving code to functions), check the output is the same, repeat
+* the add_element() function was discovered, not planned; works the same for default values
+* generalize, use until you bump into a case where it doesn't generalize anymore, generalize again
+* "I can't count the number of people who make their life worse by the first word they type is def; if the first word they type is def, then the only way to see what's going on inside is with print statements or a debugger or breakpoint() [...]"
+* fully factored code reads like english
+
+consider object oriented programming as a graph traversal problem
+
+* example: kaprekar function
+* ... traverse between existing tools (stdlib and pypi)
+* you need to have the object model in your head
+  * my note: and/or be able to explore new object models
