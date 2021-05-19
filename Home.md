@@ -150,3 +150,9 @@ consider object oriented programming as a graph traversal problem
 * ... traverse between existing tools (stdlib and pypi)
 * you need to have the object model in your head
   * my note: and/or be able to explore new object models
+
+---
+
+[Object Oriented Programming from scratch (four times)](https://www.youtube.com/watch?v=8moWQ1561FY) by Raymond Hettinger
+
+(seen, didn't take notes)
