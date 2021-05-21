@@ -156,3 +156,76 @@ consider object oriented programming as a graph traversal problem
 [Object Oriented Programming from scratch (four times)](https://www.youtube.com/watch?v=8moWQ1561FY) by Raymond Hettinger
 
 (seen, didn't take notes)
+
+---
+
+
+[Preventing, Finding, and Fixing Bugs On a Time Budget](https://www.youtube.com/watch?v=ARKbfWk4Xyw) by Raymond Hettinger
+
+[slides](https://pybay.com/site_media/slides/raymond2018-keynote/coverage.html)
+
+* threat modeling applied to testing: what is your error tolerance? what kind of errors do you expect to get?
+* covers testing tools; he likes them because he uses them; they have downsides
+
+doctest
+
+* quick to write (almost free)
+* helps you validate as you write along
+* reminds you how to use your own stuff
+  * sometime you're not familiar with the thing you're implementing (e.g. some algo): **just because you wrote it, it doesn't mean you understand it**
+* can use sphinx to make it into nice docs
+* **persuasive programming**: when you read the code, it convinces you that it's correct
+* caveat: only good for docs, not unit testing
+  
+pytest
+
+* much less typing than unittest
+  * nearly zero overhead, especially for pure function stuff
+  * for his example, unittest was 60% more verbose
+* this is important
+  * Kent Beck: (paraphrasing) "I don't get paid to write tests, I get to write working code"
+    * corolary: **if you can write tests faster, you can test more in the same amount of time**
+
+coverage
+
+* his example has 100% coverage
+* caveat: 100% test coverage means very little: all the lines ran (correctly? incorrectly? no one knows); you can still have bugs
+      
+static typing
+
+* if you only use the typing module (no checking), you get clearer code, better tooltips, better docs
+  * also, **people who think in terms of type signatures tend to write cleaner APIs**
+* add mypy for checking
+* caveat: wrestling the type system can be time consuming (e.g. for  covariant/contravariant things)
+  * my note: **know when to quit**
+* caveat: in some environments, type errors are not that common (but in some they are; threat modeling!)
+* caveat: there's a disconnect between human language and type system language (e.g. a human sees a matrix, mypy wants an Iterable[Iterable[...]]; that's confusing)
+* caveat: silently ignores some stuff (my note: use --strict)
+  
+pyflakes
+
+* cheap to run
+* unlike pylint, it's not very opinionated, and mostly finds actual bugs
+  
+hypothesis
+
+* what it is
+  * you're not making a test case, just saying there's some relationship between the inputs and the outputs
+  * has a strategy for geneating inputs
+  * if it finds one that fails, it tries to give you a simple version
+* cheap to use, finds real bugs the others don't
+  
+questions
+
+* lots of tests ossify your code, and when you change code you also have to change tests; is that a problem in practice?
+  * yes!
+  * one solution: unit tests; changing things only breaks tests for the units that were touched
+  * it's common that 100% coverage weighs you down; Kent Beck: "test the things that matter"
+  * some say it is a fact of life
+* how will testing in stdlib evolve in the future? (note, this is from 2018)
+  * stuck with unittest because no external libs requirement
+  * ossification doesn't affect stdlib, because it's *standard* (ossified by design)
+  * he uses hypothesis while developing, adding the found failing cases back into the code
+  * there's no requirement for 100% coverage
+    * they do lots of error checking for stuff that is hard to trigger (e.g. memory allocation issues); it's hard to get that fully covered
+
