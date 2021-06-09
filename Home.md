@@ -4,6 +4,8 @@ They are not the best talks in 20xx (or ever), nor will they supercharge your ca
 
 ---
 
+(these were part of my original email)
+
 [Transforming Code into Beautiful, Idiomatic Python](https://www.youtube.com/watch?v=OSGv2VnC0go) by Raymond Hettinger. Start with this one.
 
 [Beyond PEP 8 -- Best practices for beautiful intelligible code](https://www.youtube.com/watch?v=wf-BqAjZb8M) by Raymond Hettinger. Follow up with this one.
@@ -20,13 +22,15 @@ They are not the best talks in 20xx (or ever), nor will they supercharge your ca
 
 [Programming is terrible: Lessons learned from a life wasted](https://youtu.be/_eVcYAIzJfA) by Thomas Edward Figg.
 
-TODO: [Units Need Testing Too](https://pyvideo.org/pycon-us-2011/pycon-2011--units-need-testing-too.html)  by Gary Bernhardt.
-
-[Fast Test, Slow Test](https://www.youtube.com/watch?v=RAxiiRPHS9k) by Gary Bernhardt.
-
 [Boundaries](https://www.youtube.com/watch?v=eOYal8elnZk) by Gary Bernhardt.
 
 [What Does It Take To Be An Expert At Python?](https://www.youtube.com/watch?v=7lmCu8wz8ro) by James Powell.
+
+---
+
+[Fast Test, Slow Test](https://www.youtube.com/watch?v=RAxiiRPHS9k) by Gary Bernhardt.
+
+TODO: [Units Need Testing Too](https://pyvideo.org/pycon-us-2011/pycon-2011--units-need-testing-too.html)  by Gary Bernhardt.
 
 TODO: David Beazley stuff.
 
