@@ -36,6 +36,8 @@ TODO: David Beazley stuff.
 
 * http://www.dabeaz.com/generators/
 
+TODO: [The Art of Subclassing](https://www.youtube.com/watch?v=miGolgp9xq8) by Raymond Hettinger.
+
 ---
 
 [Writing Software](https://www.youtube.com/watch?v=9LfmrkyP81M) by David Heinemeier Hansson.
